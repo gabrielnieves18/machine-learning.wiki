@@ -1,1 +1,1 @@
-Lorem Ipsum
+This repository serves a testing ground for both novel and traditional machine learning techniques. The code in this repository is not meant to be use for commercial purposes and with that said; lets get started!
